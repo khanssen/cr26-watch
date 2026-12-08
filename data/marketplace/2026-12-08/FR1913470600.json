@@ -1,0 +1,288 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FR1913470600",
+    "ueiNumber": "KXQCTZ1GS851",
+    "providerName": "Palo Alto Networks Government Cloud Services",
+    "serviceName": "Palo Alto Networks Government Cloud Services",
+    "serviceAcronym": "GCS-MOD",
+    "serviceDescription": "The GCS boundary encompasses Palo Alto Networks’ cloud-delivered network security, operations, and cloud protection portfolio:\nStrata & Network Security: Strata Cloud Manager (SCM), Strata Logging Service (SLS), and cloud-delivered security services (CDSS) including Advanced WildFire, Advanced Threat Prevention (ATP), Advanced URL Filtering (AURL), Advanced DNS Security, Enterprise DLP, IoT/Device Security, and Quantum-Safe Security.\n\nPrisma SASE: Prisma Access (SSE/ZTNA), Prisma SD-WAN, Autonomous Digital Experience Management (ADEM), and Prisma Access Browser, providing secure connectivity for federal branches and mobile users.\n\nCortex Security Operations: Cortex XSIAM, Cortex XDR, Cortex XSOAR, and Cortex Xpanse, providing centralized logging, threat detection, investigation, attack surface discovery, and SOAR capabilities.\n\nPrisma Cloud: Cloud Security Posture Management (CSPM), Cloud Workload Protection (CWPP), and code-to-cloud infrastructure security.  \n\nPlatform Services & Integrations: Palo Alto Networks Hub, unified API Gateway, and Cloud Identity Engine (CIE).",
+    "certificationType": "20x",
+    "website": "https://www.paloaltonetworks.com/security-for/government/fedramp",
+    "logo": "https://www.paloaltonetworks.com/content/dam/pan/en_US/images/logos/brand/primary-company-logo/PANW_Parent_Brand_Primary_Logo_RGB.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government Community Cloud",
+    "businessCategory": [
+      "Network Management",
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://fedramp.trust.paloaltonetworks.com/",
+      "repositoryDescription": "FedRAMP Trust Center",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Email fedramp@paloaltonetworks.com",
+      "sharingDecisionPolicy": "Access may be given to Federal Agencies or Commercial Entities needing FedRAMP Certified Products. Commercial Entities must be under NDA."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/scg.json",
+      "repositoryDescription": "Secure Configuration Guidance",
+      "authenticationRequired": false,
+      "usageInstructions": "Fetch the machine-readable guide from this URL (no authentication required); a human-readable rendering is served alongside it at /api/v1/fedramp/20x/systems/panw-gcs-moderate/scg.md. Each section carries the setting, its hardened value, and verification steps — apply the settings for your deployment model and re-check after provider releases, which are versioned and announced through the published release history."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Availability"
+        ],
+        "url": "https://status.paloaltonetworks.com",
+        "repositoryDescription": "Current and 30-day historical availability of core services (CDS-CSO-AVR).",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Minimum Assessment Scope"
+        ],
+        "url": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/mas.json",
+        "repositoryDescription": "Minimum Assessment Scope: in-scope information resources, information flows and security categories, third-party resources, and supplemental materials (MAS-CSO-IIR/FLO/TPR/SUP).",
+        "authenticationRequired": true,
+        "accessRequestInstructions": "Email fedramp@paloaltonetworks.com"
+      },
+      {
+        "repositoryType": [
+          "Cryptographic Module Inventory"
+        ],
+        "url": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/manifest.json",
+        "repositoryDescription": "Cryptographic module inventory (CMU-CSO-CMD): modules, CMVP validation status, requirement levels and risk decisions — the `crypto` section of the public manifest.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2026-12-16",
+    "significantChangeNotificationMechanism": {
+      "description": "Significant changes are evaluated against the CR26 change types, approved in-app, and notified to each recorded recipient (FedRAMP, agencies) with per-recipient delivery state. Every CR26 notification window is tracked as a business-day obligation with automated reminders; late notices are permanently flagged in the history and audit feeds.",
+      "historyFeed": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/scn.json",
+      "auditRecords": "https://fedramp.trust.paloaltonetworks.com/api/v1/fedramp/20x/systems/panw-gcs-moderate/scn-audit.json"
+    },
+    "specificServicesNarrative": "None",
+    "perServiceMaterialsExplanation": "https://www.paloaltonetworks.com/security-for/government/fedramp",
+    "agencyUseCases": {
+      "useCases": [
+        {
+          "kind": "direct",
+          "definition": "Direct Use: the product is used directly by agency customers for integration into a federal information system and will receive an agency Authorization to Operate."
+        },
+        {
+          "kind": "indirect",
+          "definition": "Indirect Use: the product is included as a third-party information resource in other cloud service offerings that are directly used by agency customers."
+        }
+      ],
+      "narrative": "Agencies may use services listed with on-prem solutions (ex NGFW devices or on-prem tools and data source) or indirect uses, such as SASE solutions."
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Sales",
+      "contactName": "Palo Alto Networks FedRAMP Sales",
+      "contactEmail": "FedRAMPSales@paloaltonetworks.com"
+    },
+    {
+      "contactType": "Security",
+      "contactName": "Palo Alto Networks GRCP Team",
+      "contactEmail": "FedRAMP@paloaltonetworks.com"
+    }
+  ],
+  "assessor": {
+    "name": "Fortreum, LLC",
+    "assessorID": "201664"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Advanced WildFire (AWF)",
+      "dateAvailable": "2018-03-01",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A cloud-based malware analysis engine that uses machine learning and dynamic sandboxing to detect and prevent zero-day exploits and evasive threats."
+    },
+    {
+      "serviceName": "Advanced Threat Prevention (ATP)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An inline intrusion prevention system (IPS) that utilizes deep learning to stop known and unknown network exploits, malware, and command-and-control (C2) activity."
+    },
+    {
+      "serviceName": "Advanced URL Filtering (AURL)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A real-time, ML-powered web security service that prevents access to malicious sites, phishing pages, and inappropriate content."
+    },
+    {
+      "serviceName": "Advanced DNS Security (ADNS)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A predictive threat intelligence service that disrupts attacks leveraging DNS for command-and-control, data theft, and malware delivery."
+    },
+    {
+      "serviceName": "Next-Gen CASB (SaaS Security)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An integrated Cloud Access Security Broker (CASB) that provides visibility, compliance control, and threat prevention for sanctioned and unsanctioned SaaS applications."
+    },
+    {
+      "serviceName": "Enterprise DLP (DLP)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A comprehensive Data Loss Prevention service that identifies, monitors, and protects sensitive information across networks, clouds, and endpoints."
+    },
+    {
+      "serviceName": "IoT Security (IOT)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An ML-based discovery and security service that identifies unmanaged IoT and OT devices, enforcing granular policies to prevent associated network threats."
+    },
+    {
+      "serviceName": "App-ID Cloud Engine (ACE)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A cloud-delivered service that provides continuous, real-time application identification and control capabilities for network traffic."
+    },
+    {
+      "serviceName": "Strata Logging Service (SLS)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A centralized, scalable cloud-based logging and data storage repository that collects logs across an organization's Palo Alto Networks infrastructure."
+    },
+    {
+      "serviceName": "Prisma Access",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A cloud-delivered security service edge (SSE) that securely connects and protects mobile users, remote networks, and branch offices leveraging Zero Trust Network Access (ZTNA)."
+    },
+    {
+      "serviceName": "Prisma SD-WAN (SDWAN)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An application-defined, next-generation SD-WAN solution that simplifies branch networking and optimizes application routing performance."
+    },
+    {
+      "serviceName": "Autonomous Digital Experience Management (ADEM)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A native SASE monitoring tool that provides end-to-end visibility into endpoint, network, and application performance to ensure user productivity."
+    },
+    {
+      "serviceName": "Strata Cloud Manager (SCM)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A unified network security management platform providing centralized configuration, visibility, and AIOps across firewalls and SASE deployments."
+    },
+    {
+      "serviceName": "Quantum Safe Security",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Cryptographic security enhancements designed to protect VPNs and encrypted traffic against decryption attacks from future quantum computers."
+    },
+    {
+      "serviceName": "SASE Addons",
+      "materialsUrl": "https://docs.paloaltonetworks.com/fedramp/prisma-sase/fedramp-moderate-and-high-requirements/fedramp-moderate-and-high-support",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Supplementary licensing and capability modules that extend the core network and security functionalities of the Prisma SASE architecture.",
+      "materialsDescription": "SASE Addons"
+    },
+    {
+      "serviceName": "Prisma Browser",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A secure enterprise browser that provides built-in Zero Trust access, web security, and native data protection for users accessing SaaS and internal web applications."
+    },
+    {
+      "serviceName": "Cortex XDR",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An extended detection and response platform that integrates endpoint, network, and cloud data to hunt, investigate, and stop advanced cyberattacks."
+    },
+    {
+      "serviceName": "Cortex XSOAR",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A comprehensive security orchestration, automation, and response (SOAR) platform that standardizes and automates incident response processes and threat intelligence management."
+    },
+    {
+      "serviceName": "Cortex Xpanse",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An active attack surface management (ASM) solution that continuously discovers, evaluates, and mitigates risks across an organization's internet-facing assets."
+    },
+    {
+      "serviceName": "Cortex XSIAM",
+      "securityCategory": "Moderate",
+      "serviceDescription": "An AI-driven security operations center (SOC) platform that converges SIEM, XDR, SOAR, and ASM into a unified, automation-first threat detection and response engine."
+    },
+    {
+      "serviceName": "Cortex Cloud",
+      "securityCategory": "Moderate",
+      "serviceDescription": "The foundational cloud infrastructure and scalable data lake that powers Cortex analytics, machine learning, and security operations data storage."
+    },
+    {
+      "serviceName": "Prisma Cloud",
+      "securityCategory": "Moderate",
+      "serviceDescription": "A comprehensive Cloud Native Application Protection Platform (CNAPP) that secures infrastructure, workloads, and applications across multicloud environments."
+    },
+    {
+      "serviceName": "Cloud Identity Engine (CIE)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "The Cloud Identity Engine provides a centralized, cloud-native source of truth for user identity and authentication, enabling your organization to move toward a Zero Trust security posture. By aggregating and normalizing identity data from on-premises, cloud-based, and hybrid infrastructures, the service allows you to enforce consistent security policies based on users and groups rather than IP addresses,. This ensures that security decisions remain accurate and effective across data centers, campuses, public clouds, and remote user environments."
+    },
+    {
+      "serviceName": "Prisma Cloud Compute (PCC)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Cloud workload protection engine securing hosts, containers, and serverless runtimes within the FedRAMP authorization boundary."
+    },
+    {
+      "serviceName": "Unit 42 Managed Detection and Response (MDR)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Unit 42 Managed Detection and Response (MDR) is a 24/7 managed security service built on Cortex XDR and Cortex XSIAM, leveraging Palo Alto Networks technology, Unit 42 expertise, and threat intelligence to detect, investigate, hunt, and respond to cyber threats across endpoint, network, cloud, and identity environments."
+    },
+    {
+      "serviceName": "Unit 42 Managed XSIAM (MSIAM)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Unit 42 Managed XSIAM is a 24/7 managed SOC service built on Cortex XSIAM. Unit 42 experts deploy, operate, and continuously optimize the platform, providing security monitoring, threat detection, investigation, proactive threat hunting, response, and continuous SOC engineering across the organization’s attack surface."
+    },
+    {
+      "serviceName": "Unit 42 Managed Threat Hunting (MTH)",
+      "securityCategory": "Moderate",
+      "serviceDescription": "Unit 42 Managed Threat Hunting is a 24/7 expert-led service that proactively identifies active, hidden, and emerging threats across an organization’s environment. Powered by Cortex XDR analytics and Palo Alto Networks threat intelligence, Unit 42 threat hunters investigate security data across endpoint, network, and cloud environments to uncover advanced threats and provide actionable findings."
+    }
+  ],
+  "servicesNotIncluded": [
+    {
+      "serviceName": "Palo Alto Networks Customer Support Portal (CSP)",
+      "serviceDescription": "CSP is the customer support portal where users set up initial accounts."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1603047866",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class D (High) IaaS/PaaS provider hosting compute, storage, databases, and KMS for processing and storing federal security telemetry, logs, and configuration data."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class C (Moderate) IaaS/PaaS provider hosting compute, object storage, and networking components for Moderate-impact telemetry, threat intelligence, and cloud services."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "FR1805751477",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class D (High) IaaS/PaaS provider hosting Kubernetes clusters, global backbone routing, storage, and analytics for inline SASE, CDSS, and cloud management."
+      },
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "F1512167750",
+        "useCase": "Leveraged as a FedRAMP Rev 5 Class C (Moderate) SaaS identity provider (IdP) for centralized SSO and phishing-resistant MFA authentication of privileged boundary administrators; no customer data stored."
+      }
+    ]
+  },
+  "packageMetadata": {
+    "accountableOfficial": {
+      "name": "Palo Alto Networks GRCP Team",
+      "title": "Palo Alto Networks GRCP Team",
+      "email": "FedRAMP@paloaltonetworks.com"
+    },
+    "version": 32,
+    "lastUpdated": "2026-11-25T19:14:51.577665+00:00",
+    "sourceOfUpdate": "csp:cpo"
+  },
+  "assessmentSummary": {
+    "summary": "Fortreum recommends this system for continued authorization.",
+    "source": "Rev 5 assessment overall conclusion"
+  },
+  "ZD_frid_retro": "FR1913470600",
+  "id_matches_expected": true
+}

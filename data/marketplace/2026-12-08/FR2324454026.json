@@ -1,0 +1,36 @@
+{
+  "$schema": "https://www.fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2324454026",
+    "ueiNumber": "CYC1K9AT5SZ1",
+    "providerName": "FM:Systems",
+    "serviceName": "OpenBlue Workplace Platform",
+    "serviceAcronym": "OpenBlue Workplace Platform",
+    "serviceDescription": "OpenBlue Workplace Platform is a cloud-based platform that combines OpenBlue Workplace and OpenBlue Employee to deliver Integrated Workplace Management System (IWMS) and Workplace Experience (WEX) capabilities for managing facilities, real estate, assets, and workplace operations.\n\nThe platform supports space and occupancy management, strategic planning, room, desk, and resource scheduling, service request management, event and visitor management, asset and facility maintenance, move management, real estate and lease administration, facility project management, reporting and analytics, and interactive floor plans.\n\nAuthorized administrators can configure data fields, forms, workflows, notifications, reports, role-based access controls, and business rules to meet organizational requirements. The platform also supports integrations with Microsoft Outlook, HR data sources, IoT utilization sensors, workplace booking hardware, and AutoCAD and Revit tools for the publication, synchronization, and management of digital floor plans and workplace data.",
+    "certificationType": "Rev5",
+    "website": "https://fmsystems.com/industries/government/",
+    "logo": "https://www.fedramp.gov/assets/img/logos/CSP_logos/FM%20Logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Government Community Cloud"
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactEmail": "FedRamp@fmsgov.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactEmail": "FedRAMPsales@fmsgov.com"
+    }
+  ],
+  "assessor": {
+    "name": "A-LIGN Compliance and Security, Inc. dba A-LIGN",
+    "assessorID": "138665"
+  },
+  "ZD_frid_retro": "FR2324454026",
+  "id_matches_expected": true
+}

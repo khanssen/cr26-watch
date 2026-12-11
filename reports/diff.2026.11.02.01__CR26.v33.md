@@ -1,0 +1,1664 @@
+> new version CR26.v33: 196 substantive, 9 ruleset, 333 added, 5 removed, 410 BASELINE, 150 force-bearing, 57 silent, 1 cosmetic
+
+# CR26 diff 2026.11.02.01 -> 33
+
+| added | removed | substantive | ruleset/info | mapping | baseline | force-bearing | silent | cosmetic | derived |
+|---|---|---|---|---|---|---|---|---|---|
+| 333 | 5 | 196 | 9 | 0 | 410 | 150 | 57 | 1 | 0 |
+
+## Ruleset / dataset metadata
+- INFO
+    - `default_artifacts.FRR`: ["Explanation of how the rule is followed, or an explanation of the reason and resulting risk to customers for not following the rule.", "Verification that the … → null
+    - `default_artifacts.KSI`: ["Explanation of measures (and their objectives) that demonstrate the Key Security Indicator, or an explanation of the reason and resulting risk to customers fo… → null
+    - `description`: This datafile contains the … includes definitions, requirements, recommendations, [-and-] key security [-indicators.-] {+indicators, and control guidance. For more information about how to use this data, please check https://www.fedramp.gov/2026/sources.+}
+    - `meta.baseline`: null → CR26
+    - `meta.generated`: null → false
+    - `meta.profiles.20x`: null → ["a", "b", "c"]
+    - `meta.profiles.rev5`: null → ["b", "c", "d"]
+    - `meta.source`: null → https://github.com/FedRAMP/rules/blob/main/fedramp-consolidated-rules.json
+- SET:FRR/AFC
+    - `subsets.CSO.applicability.classes`: +['A'] -[]
+    - `subsets.FRP.applicability.classes`: +['A'] -[]
+- SET:FRR/CDS
+    - `subsets.CSO.applicability.classes`: +['A'] -[]
+    - `subsets.UTC.applicability.classes`: +['A'] -[]
+- SET:FRR/FRC
+    - `20x.subsets.CSX.applicability.classes`: +['A'] -[]
+    - `subsets.CCL.applicability.classes`: +['A'] -[]
+    - `subsets.CCL.applicability.paths`: +['Program'] -[]
+    - `subsets.CCL.applicability.types`: +['20x'] -[]
+    - `subsets.CLA.name`: [-FedRAMP-] {+20x+} Class [-A Certification Rules-] {+A-Specific Provider Responsibilities+}
+    - `tag`: [-other-] {+core+}
+- SET:FRR/IEC
+    - `subsets.CSO.applicability.classes`: +['A'] -[]
+    - `subsets.FRP.applicability.classes`: +['A'] -[]
+- SET:FRR/MKT
+    - `subsets.IIP.applicability.classes`: +['A', 'B', 'C', 'D'] -[]
+    - `tag`: [-other-] {+core+}
+- SET:FRR/REC
+    - `tag`: [-other-] {+recognition+}
+- SET:FRR/SDR
+    - `20x.subsets.CSX.applicability.classes`: +['A'] -[]
+    - `subsets.CSO.applicability.classes`: +['A'] -[]
+- SET:FRR/VDR
+    - `subsets.CSO.applicability.classes`: +['A'] -[]
+    - `subsets.TFR.applicability.classes`: +['A'] -[]
+
+## Added
+- CTL:AC-01
+- CTL:AC-02
+- CTL:AC-02-01
+- CTL:AC-02-02
+- CTL:AC-02-03
+- CTL:AC-02-04
+- CTL:AC-02-05
+- CTL:AC-02-07
+- CTL:AC-02-09
+- CTL:AC-02-11
+- CTL:AC-02-12
+- CTL:AC-02-13
+- CTL:AC-03
+- CTL:AC-04
+- CTL:AC-04-04
+- CTL:AC-04-21
+- CTL:AC-05
+- CTL:AC-06
+- CTL:AC-06-03
+- CTL:AC-06-05
+- CTL:AC-06-07
+- CTL:AC-06-09
+- CTL:AC-06-10
+- CTL:AC-07
+- CTL:AC-08
+- CTL:AC-10
+- CTL:AC-11
+- CTL:AC-11-01
+- CTL:AC-12
+- CTL:AC-14
+- CTL:AC-17
+- CTL:AC-17-01
+- CTL:AC-17-02
+- CTL:AC-17-03
+- CTL:AC-17-04
+- CTL:AC-18
+- CTL:AC-18-01
+- CTL:AC-18-03
+- CTL:AC-18-04
+- CTL:AC-18-05
+- CTL:AC-19
+- CTL:AC-19-05
+- CTL:AC-20-01
+- CTL:AC-20-02
+- CTL:AC-21
+- CTL:AC-22
+- CTL:AT-01
+- CTL:AT-02
+- CTL:AT-02-02
+- CTL:AT-02-03
+- CTL:AT-03
+- CTL:AT-04
+- CTL:AU-01
+- CTL:AU-02
+- CTL:AU-03
+- CTL:AU-03-01
+- CTL:AU-04
+- CTL:AU-05
+- CTL:AU-05-01
+- CTL:AU-05-02
+- CTL:AU-06-01
+- CTL:AU-06-03
+- CTL:AU-06-04
+- CTL:AU-06-06
+- CTL:AU-06-07
+- CTL:AU-07
+- CTL:AU-07-01
+- CTL:AU-08
+- CTL:AU-09
+- CTL:AU-09-02
+- CTL:AU-09-03
+- CTL:AU-09-04
+- CTL:AU-11
+- CTL:AU-12-01
+- CTL:AU-12-03
+- CTL:CA-01
+- CTL:CA-02-01
+- CTL:CA-02-02
+- CTL:CA-03
+- CTL:CA-03-06
+- CTL:CA-06
+- CTL:CA-07-01
+- CTL:CA-07-04
+- CTL:CA-08-01
+- CTL:CA-08-02
+- CTL:CA-09
+- CTL:CM-02
+- CTL:CM-02-02
+- CTL:CM-02-03
+- CTL:CM-02-07
+- CTL:CM-03
+- CTL:CM-03-01
+- CTL:CM-03-02
+- CTL:CM-03-04
+- CTL:CM-03-06
+- CTL:CM-04
+- CTL:CM-04-01
+- CTL:CM-04-02
+- CTL:CM-05
+- CTL:CM-05-01
+- CTL:CM-05-05
+- CTL:CM-06
+- CTL:CM-06-01
+- CTL:CM-06-02
+- CTL:CM-07
+- CTL:CM-07-01
+- CTL:CM-07-02
+- CTL:CM-07-05
+- CTL:CM-08-01
+- CTL:CM-08-02
+- CTL:CM-08-03
+- CTL:CM-08-04
+- CTL:CM-09
+- CTL:CM-10
+- CTL:CP-01
+- CTL:CP-02
+- CTL:CP-02-01
+- CTL:CP-02-02
+- CTL:CP-02-05
+- CTL:CP-02-08
+- CTL:CP-03
+- CTL:CP-03-01
+- CTL:CP-04
+- CTL:CP-04-01
+- CTL:CP-04-02
+- CTL:CP-06
+- CTL:CP-06-01
+- CTL:CP-06-02
+- CTL:CP-06-03
+- CTL:CP-07
+- CTL:CP-07-02
+- CTL:CP-07-03
+- CTL:CP-07-04
+- CTL:CP-08
+- CTL:CP-08-01
+- CTL:CP-08-02
+- CTL:CP-08-03
+- CTL:CP-08-04
+- CTL:CP-09
+- CTL:CP-09-01
+- CTL:CP-09-02
+- CTL:CP-09-03
+- CTL:CP-09-05
+- CTL:CP-09-08
+- CTL:CP-10
+- CTL:CP-10-02
+- CTL:IA-01
+- CTL:IA-02-05
+- CTL:IA-02-12
+- CTL:IA-03
+- CTL:IA-04
+- CTL:IA-05-01
+- CTL:IA-05-02
+- CTL:IA-05-06
+- CTL:IA-05-07
+- CTL:IA-05-08
+- CTL:IA-05-13
+- CTL:IA-06
+- CTL:IA-07
+- CTL:IA-08
+- CTL:IA-08-01
+- CTL:IA-08-02
+- CTL:IA-08-04
+- CTL:IA-11
+- CTL:IA-12
+- CTL:IA-12-02
+- CTL:IA-12-03
+- CTL:IA-12-04
+- CTL:IA-12-05
+- CTL:MA-01
+- CTL:MA-02
+- CTL:MA-02-02
+- CTL:MA-03
+- CTL:MA-03-01
+- CTL:MA-03-02
+- CTL:MA-03-03
+- CTL:MA-04
+- CTL:MA-04-03
+- CTL:MA-06
+- CTL:MP-01
+- CTL:MP-02
+- CTL:MP-03
+- CTL:MP-04
+- CTL:MP-05
+- CTL:MP-06
+- CTL:MP-06-01
+- CTL:MP-06-02
+- CTL:MP-06-03
+- CTL:MP-07
+- CTL:PE-01
+- CTL:PE-02
+- CTL:PE-03
+- CTL:PE-03-01
+- CTL:PE-04
+- CTL:PE-05
+- CTL:PE-06
+- CTL:PE-06-01
+- CTL:PE-06-04
+- CTL:PE-08
+- CTL:PE-08-01
+- CTL:PE-09
+- CTL:PE-10
+- CTL:PE-11
+- CTL:PE-11-01
+- CTL:PE-12
+- CTL:PE-13
+- CTL:PE-13-01
+- CTL:PE-13-02
+- CTL:PE-14
+- CTL:PE-14-02
+- CTL:PE-15
+- CTL:PE-15-01
+- CTL:PE-16
+- CTL:PE-17
+- CTL:PE-18
+- CTL:PL-01
+- CTL:PL-02
+- CTL:PL-04
+- CTL:PL-04-01
+- CTL:PL-08
+- CTL:PL-10
+- CTL:PL-11
+- CTL:PS-01
+- CTL:PS-02
+- CTL:PS-03
+- CTL:PS-03-03
+- CTL:PS-04
+- CTL:PS-04-02
+- CTL:PS-05
+- CTL:PS-06
+- CTL:PS-08
+- CTL:PS-09
+- CTL:RA-01
+- CTL:RA-02
+- CTL:RA-03
+- CTL:RA-03-01
+- CTL:RA-09
+- CTL:SA-01
+- CTL:SA-02
+- CTL:SA-03
+- CTL:SA-04
+- CTL:SA-04-01
+- CTL:SA-04-02
+- CTL:SA-04-05
+- CTL:SA-04-09
+- CTL:SA-04-10
+- CTL:SA-08
+- CTL:SA-09
+- CTL:SA-09-01
+- CTL:SA-10
+- CTL:SA-11
+- CTL:SA-11-01
+- CTL:SA-11-02
+- CTL:SA-15
+- CTL:SA-15-03
+- CTL:SA-16
+- CTL:SA-17
+- CTL:SA-21
+- CTL:SA-22
+- CTL:SC-01
+- CTL:SC-02
+- CTL:SC-03
+- CTL:SC-04
+- CTL:SC-05
+- CTL:SC-07-03
+- CTL:SC-07-04
+- CTL:SC-07-05
+- CTL:SC-07-07
+- CTL:SC-07-08
+- CTL:SC-07-10
+- CTL:SC-07-12
+- CTL:SC-07-18
+- CTL:SC-07-20
+- CTL:SC-07-21
+- CTL:SC-08
+- CTL:SC-08-01
+- CTL:SC-10
+- CTL:SC-12
+- CTL:SC-12-01
+- CTL:SC-15
+- CTL:SC-17
+- CTL:SC-18
+- CTL:SC-20
+- CTL:SC-21
+- CTL:SC-22
+- CTL:SC-23
+- CTL:SC-24
+- CTL:SC-28
+- CTL:SC-28-01
+- CTL:SC-39
+- CTL:SC-45
+- CTL:SC-45-01
+- CTL:SI-01
+- CTL:SI-02-03
+- CTL:SI-03
+- CTL:SI-04-10
+- CTL:SI-04-11
+- CTL:SI-04-12
+- CTL:SI-04-14
+- CTL:SI-04-16
+- CTL:SI-04-18
+- CTL:SI-04-19
+- CTL:SI-04-20
+- CTL:SI-04-22
+- CTL:SI-04-23
+- CTL:SI-05-01
+- CTL:SI-06
+- CTL:SI-07
+- CTL:SI-07-01
+- CTL:SI-07-02
+- CTL:SI-07-05
+- CTL:SI-07-07
+- CTL:SI-07-15
+- CTL:SI-08-02
+- CTL:SI-10
+- CTL:SI-11
+- CTL:SI-12
+- CTL:SI-16
+- CTL:SR-01
+- CTL:SR-02
+- CTL:SR-02-01
+- CTL:SR-05
+- CTL:SR-06
+- CTL:SR-09
+- CTL:SR-09-01
+- CTL:SR-10
+- CTL:SR-11
+- CTL:SR-11-01
+- CTL:SR-11-02
+- CTL:SR-12
+- FRR:CDS-TRC-NAA
+- FRR:CDS-TRC-NDA
+- FRR:FRC-CLA-KSI
+
+## Removed
+- FRR:CDS-UTC-AAD
+- FRR:FRC-CLA-IVV
+- FRR:FRC-CLA-MFR
+- FRR:FRC-CLA-OFR
+- FRR:FRC-CLA-RFR
+
+## Substantive
+- CTL:AC-06-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AC-06-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AC-06-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AC-20 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AU-06 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AU-06-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AU-10 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:AU-12 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CA-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CA-02-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CA-07 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CA-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CM-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CM-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CM-11 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CM-12 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CM-12-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CM-14 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CP-02-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CP-07-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:CP-10-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-02-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-02-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-02-06 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-02-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-04-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IA-05 **FORCE** **SILENT**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-02-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-02-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-03-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-04-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-04-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-04-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-04-06 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-04-11 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-05-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-06 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-06-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-06-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-07 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-07-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-09 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-09-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-09-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:IR-09-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:MA-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:MA-05-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:PS-07 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MAY
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-05-11 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:RA-07 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SA-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SA-09-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SA-09-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SC-07 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SC-13 **FORCE**
+    - `assess_yearly_by_class.b`: null → true
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-02-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-04-01 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-04-02 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → true
+    - `assess_yearly_by_class.d`: null → true
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-04-04 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-04-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-05 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SI-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SR-03 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- CTL:SR-08 **FORCE**
+    - `assess_yearly_by_class.b`: null → false
+    - `assess_yearly_by_class.c`: null → false
+    - `assess_yearly_by_class.d`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- FRR:AFC-CSO-EMR
+    - `artifacts.all`: ["Configuration settings for FSI mailbox", "Automated validation to check FSI mailbox configuration"] → null
+- FRR:AFC-CSO-NOC
+    - `notification`: [{"party": "FedRAMP", "method": "form", "target": "https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=51829466938011", "name": "[CSP] Notification of… → [{"party": "FedRAMP", "method": "update", "target": "CDS-CSO-PUB (Public Information)", "name": "CDS-CSO-PUB (Public Information)", "note": "FedRAMP will automa…
+- FRR:AFC-CSO-TFG
+    - `artifacts.all`: ["Configuration settings for FSI mailbox", "Automated validation to check FSI mailbox configuration"] → null
+- FRR:CCM-OCR-AVL **SILENT**
+    - `varies_by_class.a.applicable`: null → true
+    - `varies_by_class.a.following_information`: null → ["Changes to FedRAMP Certification Data", "Planned changes to FedRAMP Certification Data during at least the next 3 months", "Updated recommendations or best pr…
+- FRR:CCM-OCR-LSI **SILENT**
+    - `varies_by_class.a.applicable`: null → true
+- FRR:CCM-OCR-NRD **SILENT**
+    - `varies_by_class.a.applicable`: null → true
+- FRR:CCM-OCR-RPS **SILENT**
+    - `varies_by_class.a.applicable`: null → true
+- FRR:CCM-QTR-MTG **FORCE** **SILENT**
+    - `timeframe_num`: null → 3
+    - `timeframe_type`: null → months
+    - `varies_by_class.a.artifacts.all`: ["selected ordinal recurrence for the synchronous Quarterly Review cycle if applicable."] → null
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications MAY host a synchronous Quarterly Review every 3 months, open to all necessary parties, to review aspects of the most recen… → null
+    - `varies_by_class.a.timeframe_num`: 3 → null
+    - `varies_by_class.a.timeframe_type`: months → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD host a synchronous … most relevance to agencies.
+    - `varies_by_class.b.timeframe_num`: 3 → null
+    - `varies_by_class.b.timeframe_type`: months → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MUST host a synchronous … most relevance to agencies.
+    - `varies_by_class.c.timeframe_num`: 3 → null
+    - `varies_by_class.c.timeframe_type`: months → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST host a synchronous … most relevance to agencies.
+    - `varies_by_class.d.timeframe_num`: 3 → null
+    - `varies_by_class.d.timeframe_type`: months → null
+- FRR:CDS-CSO-AVR **SILENT**
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD maintain a web … service offering is unavailable.
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MUST maintain a web … service offering is unavailable.
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MUST maintain a web … service offering is unavailable.
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST maintain a web … service offering is unavailable.
+- FRR:CDS-CSO-FRC **SILENT**
+    - `note`: FedRAMP [-provides-] {+supplies+} Certification Reports for all … the Agency Certification path.
+- FRR:CDS-CSO-HAD **FORCE**
+    - `force`: MUST → null
+    - `note`: Historical snapshots do not need to be reconstructed for periods before the provider's first Ongoing Certification Report, but should be maintained for all subs… → null
+    - `notes`: null → ["This basically means just providing historical snapshots when available, but instead of every single change you can just show historical data from the last On…
+    - `statement`: Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be availab… → null
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.a.statement`: null → Providers MAY supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MAY be available…
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.b.statement`: null → Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be availab…
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: null → Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be availab…
+    - `varies_by_class.d.force`: null → MUST
+    - `varies_by_class.d.statement`: null → Providers MUST supply snapshots of FedRAMP Certification Data aligned to Ongoing Certification Reports to all necessary parties; these snapshots MUST be availab…
+- FRR:CDS-CSO-PSM **FORCE** **SILENT**
+    - `artifacts.all`: null → ["Explanation of the supplied materials, including how to access and use them."]
+    - `varies_by_class.a.applicable`: null → false
+    - `varies_by_class.a.artifacts.all`: ["Explanation of the supplied materials, including how to access and use them."] → null
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications MAY supply per-service FedRAMP Certification materials. → null
+    - `varies_by_class.b.artifacts.all`: ["Explanation of the supplied materials, including how to access and use them."] → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MAY supply per-service FedRAMP Certification materials.
+    - `varies_by_class.c.artifacts.all`: ["Explanation of the supplied materials, including how to access and use them."] → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MAY supply per-service FedRAMP Certification materials.
+    - `varies_by_class.d.artifacts.all`: ["Explanation of the supplied materials, including how to access and use them."] → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST supply per-service FedRAMP Certification materials.
+- FRR:CDS-CSO-PUB
+    - `following_information`: ["FedRAMP ID", "Service Model", "Deployment Model", "Business Category", "UEI Number", "Sales Contact Information", "Security Contact Information", "Product Web… → null
+    - `terms`: +[] -['FedRAMP Certification Report', 'FedRAMP Recognized', 'Ongoing Certification', 'Ongoing Certification Report (OCR)', 'Security Category']
+    - `varies_by_class.a.following_information`: null → ["FedRAMP ID", "Service Model", "Deployment Model", "Business Category", "UEI Number", "Sales Contact Information", "Security Contact Information", "Product Web…
+    - `varies_by_class.b.following_information`: null → ["FedRAMP ID", "Service Model", "Deployment Model", "Business Category", "UEI Number", "Sales Contact Information", "Security Contact Information", "Product Web…
+    - `varies_by_class.c.following_information`: null → ["FedRAMP ID", "Service Model", "Deployment Model", "Business Category", "UEI Number", "Sales Contact Information", "Security Contact Information", "Product Web…
+    - `varies_by_class.d.following_information`: null → ["FedRAMP ID", "Service Model", "Deployment Model", "Business Category", "UEI Number", "Sales Contact Information", "Security Contact Information", "Product Web…
+- FRR:CDS-CSO-UTC **FORCE**
+    - `force`: MUST → null
+    - `note`: Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC… → null
+    - `statement`: Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties. → null
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.a.note`: null → If a provider already uses a basic trust center service that isn't FedRAMP-compatible, it may continue to do so but should be aware of the limitations and plan …
+    - `varies_by_class.a.statement`: null → Providers MAY use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.b.note`: null → Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC…
+    - `varies_by_class.b.statement`: null → Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.note`: null → Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC…
+    - `varies_by_class.c.statement`: null → Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+    - `varies_by_class.d.force`: null → MUST
+    - `varies_by_class.d.note`: null → Rules for FedRAMP-Compatible Trust Centers are explained in the Certification Data Sharing Rules under the FedRAMP-Compatible Trust Centers section (id: CDS-TRC…
+    - `varies_by_class.d.statement`: null → Providers MUST use a FedRAMP-compatible trust center to store and share FedRAMP Certification Data with all necessary parties.
+- FRR:CMU-CSO-UVM
+    - `artifacts.all`: null → ["List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of su…
+    - `varies_by_class.a.applicable`: null → true
+    - `varies_by_class.a.artifacts.all`: ["List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of su… → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] MAY use cryptographic modules … protect federal customer data.
+    - `varies_by_class.b.artifacts.all`: ["List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of su… → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MAY use cryptographic modules … protect federal customer data.
+    - `varies_by_class.c.artifacts.all`: ["List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of su… → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD use cryptographic modules … protect federal customer data.
+    - `varies_by_class.d.artifacts.all`: ["List of cryptographic modules including whether these modules are validated under the NIST Cryptographic Module Validation Program or are update streams of su… → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST use cryptographic modules … protect federal customer data.
+- FRR:CPO-CSF-CPM **FORCE** **SILENT**
+    - `force`: null → MUST
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-with Rev5 Class B Certifications-] MUST persistently maintain their … least once every year.
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-with Rev5 Class C Certifications-] MUST persistently maintain their … least once every year.
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-with Rev5 Class D Certifications-] MUST persistently maintain their … once every six months.
+- FRR:CPO-CSO-MTD **SILENT**
+    - `varies_by_class.a.applicable`: null → true
+- FRR:CPO-CSO-OSA **FORCE** **SILENT**
+    - `force`: null → MUST
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers seeking Class A Certification MAY also include an overall summary of their FedRAMP independent assessment in their Certification Package Overview. → null
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-seeking Class B Certification-] MUST also include the … their Certification Package Overview.
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-seeking Class C Certification-] MUST also include the … their Certification Package Overview.
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-seeking Class D Certification-] MUST also include the … their Certification Package Overview.
+- FRR:CPO-CSO-OVR **SILENT**
+    - `varies_by_class.a.applicable`: null → true
+    - `varies_by_class.a.following_information`: null → ["Certification Package Overview: CPO-CSO-MTD (Certification Package Overview Metadata)", "Certification Data Sharing: CDS-CSO-PUB (Public Information)", "Certi…
+- FRR:CPO-CSX-CPM **SILENT**
+    - `varies_by_class.a.statement`: Providers [-with 20x Class A Certifications-] SHOULD persistently maintain their … once every 3 months.
+    - `varies_by_class.b.statement`: Providers [-with 20x Class B Certifications-] MUST persistently maintain their … least once every month.
+    - `varies_by_class.c.statement`: Providers [-with 20x Class C Certifications-] MUST persistently maintain their … once every 2 weeks.
+    - `varies_by_class.d.statement`: Providers [-with 20x Class D Certifications-] MUST persistently maintain their … least once every week.
+- FRR:FRC-APP-FIA **FORCE**
+    - `timeframe_num`: null → 3
+    - `timeframe_type`: null → months
+    - `varies_by_class.a.applicable`: null → false
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers seeking Class A Certification MAY supply a fresh initial FedRAMP independent assessment that was completed by a FedRAMP Recognized independent assessm… → null
+    - `varies_by_class.a.timeframe_num`: 3 → null
+    - `varies_by_class.a.timeframe_type`: months → null
+    - `varies_by_class.b.statement`: Providers [-seeking Class B Certification-] MUST supply a fresh … the previous 3 months.
+    - `varies_by_class.b.timeframe_num`: 3 → null
+    - `varies_by_class.b.timeframe_type`: months → null
+    - `varies_by_class.c.statement`: Providers [-seeking Class C Certification-] MUST supply a fresh … the previous 3 months.
+    - `varies_by_class.c.timeframe_num`: 3 → null
+    - `varies_by_class.c.timeframe_type`: months → null
+    - `varies_by_class.d.statement`: Providers [-seeking Class D Certification-] MUST supply a fresh … the previous 3 months.
+    - `varies_by_class.d.timeframe_num`: 3 → null
+    - `varies_by_class.d.timeframe_type`: months → null
+- FRR:FRC-APP-USA **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:FRC-APS-ATO **SILENT**
+    - `statement`: Providers [-seeking a FedRAMP Rev5 Agency Certification-] MUST have completed the … government channels to FedRAMP.
+- FRR:FRC-CCL-DCC **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:FRC-CCL-DNP **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:FRC-CLA-ASF **SILENT**
+    - `statement`: Providers [-seeking a FedRAMP Class A Certification-] MUST have completed a … the past 12 months:
+- FRR:FRC-CLA-EAM **SILENT**
+    - `statement`: Providers [-seeking a FedRAMP Class A Certification-] MUST supply the following … to all necessary parties:
+- FRR:FRC-CSF-BSL **FORCE** **SILENT**
+    - `force`: null → MUST
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-seeking FedRAMP Rev5 Class B Certification-] MUST include at least … their Security Decision Record:
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-seeking FedRAMP Rev5 Class C Certification-] MUST include at least … their Security Decision Record:
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-seeking FedRAMP Rev5 Class D Certification-] MUST include at least … their Security Decision Record:
+- FRR:FRC-CSO-PKG
+    - `following_information`: +['A Security Decision Record (SDR) that includes all required information for each applicable FedRAMP Practice, following the applicable rules in the SDR Ruleset'] -['Implementation, Validation, and Assessment information for each relevant FedRAMP requirement/control/ksi as defined in SDR-CSO-FRR (FedRAMP Rules)']
+    - `related`: +[] -['SDR-CSO-FRR']
+    - `statement`: Providers [-seeking a Certification-] MUST supply a complete … least the following information:
+    - `terms`: +['FedRAMP Practices'] -['Validation']
+- FRR:FRC-CSX-MAS **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:FRC-CSX-VVK **FORCE** **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers seeking 20x Class A Certification MAY implement automated methods to persistently verify and validate the accuracy and completeness of Key Security In… → null
+    - `varies_by_class.b.statement`: Providers [-seeking 20x Class B Certification-] SHOULD implement automated methods … each Key Security Indicator.
+    - `varies_by_class.c.statement`: Providers [-seeking 20x Class C Certification-] MUST implement automated methods … each Key Security Indicator.
+    - `varies_by_class.d.statement`: Providers [-seeking 20x Class D Certification-] MUST implement automated methods … each Key Security Indicator.
+- FRR:FRC-CSX-VVR **FORCE** **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers seeking 20x Class A Certification MAY implement automated methods to persistently verify and validate the accuracy and completeness of the Security De… → null
+    - `varies_by_class.b.statement`: Providers [-seeking 20x Class B Certification-] SHOULD implement automated methods … FedRAMP rules when applicable.
+    - `varies_by_class.c.statement`: Providers [-seeking 20x Class C Certification-] SHOULD implement automated methods … FedRAMP rules when applicable.
+    - `varies_by_class.d.statement`: Providers [-seeking 20x Class D Certification-] SHOULD implement automated methods … FedRAMP rules when applicable.
+- FRR:IEC-CSO-AIR **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:IEC-CSO-EFR **FORCE** **SILENT**
+    - `statement`: Providers MUST promptly evaluate … FedRAMP Reportable Incidents and [-must-] {+MUST+} be reported following the … Evaluation and Communication rules.
+- FRR:IEC-CSO-FIR **FORCE** **SILENT**
+    - `artifacts.all`: null → ["An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."]
+    - `force`: null → MUST
+    - `varies_by_class.a.artifacts.all`: ["An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.a.force`: MUST → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] MUST responsibly notify all … all previously reported information.
+    - `varies_by_class.b.artifacts.all`: ["An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MUST responsibly notify all … all previously reported information.
+    - `varies_by_class.c.artifacts.all`: ["An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MUST responsibly notify all … all previously reported information.
+    - `varies_by_class.d.artifacts.all`: ["An Final Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST responsibly notify all … all previously reported information.
+- FRR:IEC-CSO-IIR **SILENT**
+    - `artifacts.all`: null → ["An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."]
+    - `varies_by_class.a.artifacts.all`: ["An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD responsibly notify all … status for each item:
+    - `varies_by_class.b.artifacts.all`: ["An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MUST responsibly notify all … status for each item:
+    - `varies_by_class.c.artifacts.all`: ["An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MUST responsibly notify all … status for each item:
+    - `varies_by_class.d.artifacts.all`: ["An Initial Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST responsibly notify all … status for each item:
+- FRR:IEC-CSO-OIR **SILENT**
+    - `artifacts.all`: null → ["An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."]
+    - `varies_by_class.a.artifacts.all`: ["An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD responsibly notify all … status for each item:
+    - `varies_by_class.b.artifacts.all`: ["An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MUST responsibly notify all … status for each item:
+    - `varies_by_class.c.artifacts.all`: ["An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MUST responsibly notify all … status for each item:
+    - `varies_by_class.d.artifacts.all`: ["An Ongoing Incident Report for one or more incidents. The report can be from real incidents, simulated incidents, or a combination of sources."] → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST responsibly notify all … status for each item:
+- FRR:IVV-CSF-AIA **FORCE** **SILENT**
+    - `force`: null → MUST
+    - `timeframe_num`: null → 1
+    - `timeframe_type`: null → years
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-with Rev5 Class B Certifications-] MUST include the following … least once per year:
+    - `varies_by_class.b.timeframe_num`: 1 → null
+    - `varies_by_class.b.timeframe_type`: years → null
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-with Rev5 Class C Certifications-] MUST include the following … least once per year:
+    - `varies_by_class.c.timeframe_num`: 1 → null
+    - `varies_by_class.c.timeframe_type`: years → null
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-with Rev5 Class D Certifications-] MUST include the following … least once per year:
+    - `varies_by_class.d.timeframe_num`: 1 → null
+    - `varies_by_class.d.timeframe_type`: years → null
+- FRR:IVV-CSO-FIA **FORCE** **SILENT**
+    - `force`: null → MUST
+    - `timeframe_num`: null → 1
+    - `timeframe_type`: null → years
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications MAY persistently complete an independent verification and validation assessment of all applicable FedRAMP rules with a Fed… → null
+    - `varies_by_class.a.timeframe_num`: 1 → null
+    - `varies_by_class.a.timeframe_type`: years → null
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MUST persistently complete an … a FedRAMP independent assessment.
+    - `varies_by_class.b.timeframe_num`: 1 → null
+    - `varies_by_class.b.timeframe_type`: years → null
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MUST persistently complete an … a FedRAMP independent assessment.
+    - `varies_by_class.c.timeframe_num`: 1 → null
+    - `varies_by_class.c.timeframe_type`: years → null
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] MUST persistently complete an … a FedRAMP independent assessment.
+    - `varies_by_class.d.timeframe_num`: 1 → null
+    - `varies_by_class.d.timeframe_type`: years → null
+- FRR:IVV-CSX-AIA **FORCE**
+    - `force`: null → MUST
+    - `varies_by_class.a.applicable`: null → true
+    - `varies_by_class.a.force`: MUST → null
+    - `varies_by_class.a.statement`: Providers [-with 20x Class A Certifications-] MUST meet the expectations … independent verification and validation [-assessment.-] {+assessment; a separate FedRAMP independent assessment is not necessary.+}
+    - `varies_by_class.b.force`: MUST → null
+    - `varies_by_class.b.statement`: Providers [-with 20x Class B Certifications-] MUST include all Key … least once per year.
+    - `varies_by_class.c.force`: MUST → null
+    - `varies_by_class.c.statement`: Providers [-with 20x Class C Certifications-] MUST include all Key … least once per year.
+    - `varies_by_class.d.force`: MUST → null
+    - `varies_by_class.d.statement`: Providers [-with 20x Class D Certifications-] MUST include all Key … least once per year.
+- FRR:MAS-CSO-FLO
+    - `artifacts.all`: +[] -['The code for the automated process used to generate the machine readable output.']
+- FRR:MAS-CSO-IIR
+    - `artifacts.all`: +[] -['The code for the automated process used to generate the machine readable output.']
+    - `varies_by_class.a.applicable`: null → true
+- FRR:MAS-CSO-MDI
+    - `artifacts.all`: +[] -['The code for the automated process used to generate the machine readable output.']
+- FRR:MAS-CSO-TPR
+    - `artifacts.all`: +[] -['The code for the automated process used to generate the machine readable output.']
+- FRR:MKT-IIP-DLA
+    - `note`: null → Implementation for this rule only requires an acknowledgement that the provider is aware of the 2-year limit on Initial Implementation Phase listing.
+    - `statement`: Providers MUST [-demonstrate that an assessment for a FedRAMP Certification Class B, C, or D has been scheduled-] {+advance from the Initial Implementation Phase+} within 2 years of initial [-listing in the-] {+listing, either by applying for a FedRAMP Certification or scheduling an+} Initial [-Implementation Phase.-] {+FedRAMP Assessment.+}
+    - `terms`: +['Initial FedRAMP Assessment'] -['Certification Class']
+- FRR:SCG-CSO-SDF **SILENT**
+    - `artifacts.all`: +['Explanation of how to access this information or explanation why this functionality is not available'] -['Explanation of how to access this information', 'or explanation why this functionality is not available']
+- FRR:SCG-ENH-API **SILENT**
+    - `artifacts.all`: +['Explanation of how to access this information or explanation why this functionality is not available'] -['Explanation of how to access this information', 'or explanation why this functionality is not available']
+- FRR:SCG-ENH-CMP **SILENT**
+    - `artifacts.all`: +['Explanation of how to access this information or explanation why this functionality is not available'] -['Explanation of how to access this information', 'or explanation why this functionality is not available']
+- FRR:SCG-ENH-EXP **SILENT**
+    - `artifacts.all`: +['Explanation of how to access this information or explanation why this functionality is not available'] -['Explanation of how to access this information', 'or explanation why this functionality is not available']
+- FRR:SCG-ENH-MRG **SILENT**
+    - `artifacts.all`: +['Explanation of how to access this information or explanation why this functionality is not available'] -['Explanation of how to access this information', 'or explanation why this functionality is not available']
+- FRR:SCG-ENH-VRH **SILENT**
+    - `artifacts.all`: +['Explanation of how to access this information or explanation why this functionality is not available'] -['Explanation of how to access this information', 'or explanation why this functionality is not available']
+- FRR:SCN-CSO-EVA **SILENT**
+    - `artifacts.all`: +['Evidence of significant change evaluation including a description fo the change, the determined type, and an explanation for the decision. At least one example must be provided for each type of change. Real examples are preferred but the provider may use fictitious examples as long as the example provides evidence of the decision making process.'] -['Evidence of significant change evaluation including a description fo the change, the determined type, and an explanation for the decision. At least one example must be provided for each type of change. Real examples are prefered but the provider may use fictitious examples as long as the example provides evidence of the decision making process.']
+    - `following_information`: +['If it is, is it a FedRAMP Certification class change?  --> This requires a new assessment and cannot be done under the Significant Change Notification rules.'] -['If it is, is it an FedRAMP Certification class change?  --> This requires a new assessment and cannot be done under the Significant Change Notification rules.']
+- FRR:SCN-FRP-CAP **SILENT**
+    - `note`: The circumstances and conditions … be documented in the [-Correcive-] {+Corrective+} Action Plan.
+- FRR:SCN-TRF-TPR **SILENT**
+    - `artifacts.all`: +['Third Party assessment report OR explanation why a third party assessor was not engaged'] -['Third Party assesment report OR explanation why a third party assessor was not engaged']
+- FRR:SDR-CSO-FRR
+    - `following_information`: ["Explanation of how the rule is followed, or an explanation of the reason and resulting risk to customers for not following the rule.", "Verification that the … → null
+    - `terms`: +[] -['Artifacts', 'Validation', 'Verification']
+    - `varies_by_class.a.following_information`: null → ["Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementat…
+    - `varies_by_class.a.notes`: null → ["Most rules are likely to be unique federal requirements and may not have direct equivalents in external security frameworks, but providers should still attemp…
+    - `varies_by_class.b.following_information`: null → ["Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementat…
+    - `varies_by_class.c.following_information`: null → ["Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementat…
+    - `varies_by_class.d.following_information`: null → ["Explanation of how the rule is implemented, or an explanation of the reason and resulting risk to customers for not implementing the rule; partial implementat…
+- FRR:SDR-CSX-KMT **SILENT**
+    - `varies_by_class.a.statement`: Providers [-with 20x Class A Certifications-] MAY also include historical … their Security Decision Record.
+    - `varies_by_class.b.statement`: Providers [-with 20x Class B Certifications-] SHOULD also include historical … applicable Key Security Indicator:
+    - `varies_by_class.c.statement`: Providers [-with 20x Class C Certifications-] MUST also include historical … applicable Key Security Indicator:
+    - `varies_by_class.d.statement`: Providers [-with 20x Class D Certifications-] MUST significantly supersede the … 20x Phase 4 Pilot.
+- FRR:VDR-CSO-ADT **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:VDR-CSO-DAC **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:VDR-CSO-DFR **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+- FRR:VDR-TFR-MVF **SILENT**
+    - `varies_by_class.a.applicable`: null → false
+    - `varies_by_class.b.statement`: Providers [-of FedRAMP Rev5 Class B offerings-] SHOULD verify and validate … least once every month.
+    - `varies_by_class.c.statement`: Providers [-of FedRAMP Rev5 Class C offerings-] MUST verify and validate … least once every month.
+    - `varies_by_class.d.statement`: Providers [-of FedRAMP Rev5 Class D offerings-] MUST verify and validate … least once every month.
+- FRR:VDR-TFR-MVX **FORCE**
+    - `varies_by_class.a.statement`: Providers [-of FedRAMP 20x Class A offerings-] SHOULD verify and validate … least once every month.
+    - `varies_by_class.b.statement`: Providers [-of FedRAMP 20x Class B offerings-] MUST verify and validate … once every 7 days.
+    - `varies_by_class.c.statement`: Providers [-of FedRAMP 20x Class C offerings-] MUST verify and validate … once every 3 days.
+    - `varies_by_class.d.force`: null → MUST
+    - `varies_by_class.d.statement`: null → Providers MUST verify and validate the status of machine-based information resources at least once every 3 days.
+    - `varies_by_class.d.timeframe_num`: null → 3
+    - `varies_by_class.d.timeframe_type`: null → days
+- FRR:VDR-TFR-NMV **FORCE**
+    - `force`: MUST → null
+    - `statement`: Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months. → null
+    - `varies_by_class.a.applicable`: null → false
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.b.statement`: null → Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months.
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: null → Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months.
+    - `varies_by_class.d.force`: null → MUST
+    - `varies_by_class.d.statement`: null → Providers MUST verify and validate the status of non-machine-based information resources at least once every 3 months.
+- FRR:VDR-TFR-PCD **FORCE** **SILENT**
+    - `force`: null → SHOULD
+    - `timeframe_type`: null → months
+    - `varies_by_class.a.force`: SHOULD → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD persistently perform vulnerability … once every 6 months.
+    - `varies_by_class.a.timeframe_type`: months → null
+    - `varies_by_class.b.force`: SHOULD → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD persistently perform vulnerability … once every 6 months.
+    - `varies_by_class.b.timeframe_type`: months → null
+    - `varies_by_class.c.force`: SHOULD → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD persistently perform vulnerability … least once every month.
+    - `varies_by_class.c.timeframe_type`: months → null
+    - `varies_by_class.d.force`: SHOULD → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD persistently perform vulnerability … least once every month.
+    - `varies_by_class.d.timeframe_type`: months → null
+- FRR:VDR-TFR-PDD **FORCE** **SILENT**
+    - `force`: null → SHOULD
+    - `varies_by_class.a.force`: SHOULD → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD persistently perform vulnerability … once every 3 months.
+    - `varies_by_class.b.force`: SHOULD → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD persistently perform vulnerability … least once every month.
+    - `varies_by_class.c.force`: SHOULD → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD persistently perform vulnerability … once every 14 days.
+    - `varies_by_class.d.force`: SHOULD → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD persistently perform vulnerability … once every 7 days.
+- FRR:VDR-TFR-PSD **FORCE** **SILENT**
+    - `force`: null → SHOULD
+    - `timeframe_type`: null → days
+    - `varies_by_class.a.force`: SHOULD → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD persistently perform vulnerability … once every 14 days.
+    - `varies_by_class.a.timeframe_type`: days → null
+    - `varies_by_class.b.force`: SHOULD → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD persistently perform vulnerability … once every 7 days.
+    - `varies_by_class.b.timeframe_type`: days → null
+    - `varies_by_class.c.force`: SHOULD → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD persistently perform vulnerability … once every 3 days.
+    - `varies_by_class.c.timeframe_type`: days → null
+    - `varies_by_class.d.force`: SHOULD → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD persistently perform vulnerability … least once per day.
+    - `varies_by_class.d.timeframe_type`: days → null
+- FRR:VDR-TFR-PVR **FORCE**
+    - `force`: null → SHOULD
+    - `varies_by_class.a.force`: SHOULD → null
+    - `varies_by_class.a.pain_timeframes.1`: {} → null
+    - `varies_by_class.a.pain_timeframes.2.irv_lev.description`: Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.2.irv_lev.timeframe_num`: 96 → null
+    - `varies_by_class.a.pain_timeframes.2.irv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.2.nirv_lev.description`: Not Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.2.nirv_lev.timeframe_num`: 160 → null
+    - `varies_by_class.a.pain_timeframes.2.nirv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.2.nlev.description`: Not Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.2.nlev.timeframe_num`: 192 → null
+    - `varies_by_class.a.pain_timeframes.2.nlev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.3.irv_lev.description`: Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.3.irv_lev.timeframe_num`: 32 → null
+    - `varies_by_class.a.pain_timeframes.3.irv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.3.nirv_lev.description`: Not Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.3.nirv_lev.timeframe_num`: 64 → null
+    - `varies_by_class.a.pain_timeframes.3.nirv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.3.nlev.description`: Not Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.3.nlev.timeframe_num`: 192 → null
+    - `varies_by_class.a.pain_timeframes.3.nlev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.4.irv_lev.description`: Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.4.irv_lev.timeframe_num`: 8 → null
+    - `varies_by_class.a.pain_timeframes.4.irv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.4.nirv_lev.description`: Not Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.4.nirv_lev.timeframe_num`: 32 → null
+    - `varies_by_class.a.pain_timeframes.4.nirv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.4.nlev.description`: Not Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.4.nlev.timeframe_num`: 64 → null
+    - `varies_by_class.a.pain_timeframes.4.nlev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.5.irv_lev.description`: Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.5.irv_lev.timeframe_num`: 4 → null
+    - `varies_by_class.a.pain_timeframes.5.irv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.5.nirv_lev.description`: Not Internet-Reachable Vulnerability + Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.5.nirv_lev.timeframe_num`: 8 → null
+    - `varies_by_class.a.pain_timeframes.5.nirv_lev.timeframe_type`: days → null
+    - `varies_by_class.a.pain_timeframes.5.nlev.description`: Not Likely Exploitable Vulnerability → null
+    - `varies_by_class.a.pain_timeframes.5.nlev.timeframe_num`: 32 → null
+    - `varies_by_class.a.pain_timeframes.5.nlev.timeframe_type`: days → null
+    - `varies_by_class.a.statement`: Providers [-with Class A Certifications-] SHOULD partially mitigate vulnerabilities, … potential agency impact within [-the timeframes from evaluation shown below, factoring for the current Potential Agency Impact N-rating as defined in VER-EVA-EPA (Estimate Potential Agency Impact), internet reachability, and likely exploitability.-] {+appropriate timeframes.+}
+    - `varies_by_class.b.force`: SHOULD → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD partially mitigate vulnerabilities, … reachability, and likely exploitability:
+    - `varies_by_class.c.force`: SHOULD → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD partially mitigate vulnerabilities, … reachability, and likely exploitability:
+    - `varies_by_class.d.force`: SHOULD → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD partially mitigate vulnerabilities, … reachability, and likely exploitability:
+- FRR:VER-RPT-PER
+    - `statement`: Providers MUST {+responsibly+} report vulnerability detection and … Certification Data Sharing rules.
+    - `terms`: +['Responsibly'] -[]
+- FRR:VER-TFR-EVU **FORCE** **SILENT**
+    - `force`: null → SHOULD
+    - `timeframe_type`: null → days
+    - `varies_by_class.a.force`: SHOULD → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications SHOULD evaluate ALL vulnerabilities as required by VER-EVA (Evaluation) within 14 days of detection. → null
+    - `varies_by_class.a.timeframe_num`: 14 → null
+    - `varies_by_class.a.timeframe_type`: days → null
+    - `varies_by_class.b.force`: SHOULD → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD evaluate ALL vulnerabilities … 7 days of detection.
+    - `varies_by_class.b.timeframe_type`: days → null
+    - `varies_by_class.c.force`: SHOULD → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD evaluate ALL vulnerabilities … 5 days of detection.
+    - `varies_by_class.c.timeframe_type`: days → null
+    - `varies_by_class.d.force`: SHOULD → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD evaluate ALL vulnerabilities … 2 days of detection.
+    - `varies_by_class.d.timeframe_type`: days → null
+- FRR:VER-TFR-IRI **FORCE** **SILENT**
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications MAY treat internet-reachable likely exploitable vulnerabilities where Potential Agency Impact N-rating > 3 as a FedRAMP Re… → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MAY treat internet-reachable likely … at N3 or below.
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD treat internet-reachable likely … at N3 or below.
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD treat internet-reachable likely … at N3 or below.
+- FRR:VER-TFR-MRH **FORCE** **SILENT**
+    - `artifacts.all`: null → ["URL and access instructions for historical vulnerability detection and response activity in machine readable format or an explanation of why machine readable …
+    - `force`: null → SHOULD
+    - `varies_by_class.a.artifacts.all`: ["URL and access instructions for historical vulnerability detection and response activity in machine readable format"] → null
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications MAY make all recent historical vulnerability detection and response activity available in JSON format for automated retrie… → null
+    - `varies_by_class.a.timeframe_num`: 1 → null
+    - `varies_by_class.a.timeframe_type`: months → null
+    - `varies_by_class.b.artifacts.all`: ["URL and access instructions for historical vulnerability detection and response activity in machine readable format", "or an explanation of why machine readab… → null
+    - `varies_by_class.b.force`: SHOULD → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] SHOULD make all recent … least once every month.
+    - `varies_by_class.c.artifacts.all`: ["URL and access instructions for historical vulnerability detection and response activity in machine readable format", "or an explanation of why machine readab… → null
+    - `varies_by_class.c.force`: SHOULD → null
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] SHOULD make all recent … once every 14 days.
+    - `varies_by_class.d.artifacts.all`: ["URL and access instructions for historical vulnerability detection and response activity in machine readable format", "or an explanation of why machine readab… → null
+    - `varies_by_class.d.force`: SHOULD → null
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD make all recent … once every 7 days.
+- FRR:VER-TFR-NRI **FORCE** **SILENT**
+    - `varies_by_class.a.force`: MAY → null
+    - `varies_by_class.a.statement`: Providers with Class A Certifications MAY treat likely exploitable vulnerabilities that are NOT internet-reachable where Potential Agency Impact N-rating = 5 as… → null
+    - `varies_by_class.b.statement`: Providers [-with Class B Certifications-] MAY treat likely exploitable … at N4 or below.
+    - `varies_by_class.c.statement`: Providers [-with Class C Certifications-] MAY treat likely exploitable … at N4 or below.
+    - `varies_by_class.d.statement`: Providers [-with Class D Certifications-] SHOULD treat likely exploitable … at N4 or below.
+- KSI:KSI-CED-RAT **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CMT-LMC **FORCE**
+    - `force`: null → MUST
+- KSI:KSI-CMT-RMV **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CMT-RVP **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CMT-VTD **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-DFP **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-EIS **FORCE** **SILENT**
+    - `statement`: null → Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational …
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.b.statement`: **Optional:** Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intende… → null
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: Automated services are used to persistently assess the security of all machine-based information resources and automatically enforce their intended operational … → null
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-IBP **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-MAT **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-OFA **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-RNT **FORCE**
+    - `force`: null → MUST
+- KSI:KSI-CNA-RVP **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-CNA-ULN **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-IAM-AAM **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-IAM-APM **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-IAM-ELP **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-IAM-JIT **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-IAM-SNU **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-IAM-SUS **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-INR-AAR **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-INR-RIR **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-INR-RPI **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-MLA-ALA **FORCE** **SILENT**
+    - `statement`: null → A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on orga…
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.b.statement`: **Optional:** A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data… → null
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: A least-privileged, role and attribute-based, and just-in-time access authorization model is used and persistently reviewed for access to log data based on orga… → null
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-MLA-EVC **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-MLA-LET **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-MLA-OSM **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-MLA-RVL **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-PIY-GIV **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-PIY-RES **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-PIY-RIS **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-PIY-RSD **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-PIY-RVD **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-RPL-ABO **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-RPL-ARP **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-RPL-RRO **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-RPL-TRC **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SCR-MIT **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SCR-MON **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-ACM **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-ASM **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-EIS **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-PRR **FORCE** **SILENT**
+    - `statement`: null → Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that wou…
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.b.statement`: **Optional:** Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual ele… → null
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: Plans, procedures, and the state of information resources are persistently reviewed after making changes to limit and remove unwanted residual elements that wou… → null
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-RUD **FORCE** **SILENT**
+    - `statement`: null → Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; thi…
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.b.statement`: **Optional:** Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if ap… → null
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: Unwanted federal customer data is removed promptly when requested by an agency in alignment with customer agreements, including from backups if appropriate; thi… → null
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-SIN **FORCE**
+    - `force`: null → MUST
+- KSI:KSI-SVC-VCM **FORCE** **SILENT**
+    - `statement`: null → The authenticity and integrity of communications between machine-based information resources is persistently validated using automation.
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MAY
+    - `varies_by_class.b.statement`: **Optional:** The authenticity and integrity of communications between machine-based information resources is persistently validated using automation. → null
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.c.statement`: The authenticity and integrity of communications between machine-based information resources is persistently validated using automation. → null
+    - `varies_by_class.d.force`: null → MUST
+- KSI:KSI-SVC-VRI **FORCE**
+    - `varies_by_class.a.force`: null → MAY
+    - `varies_by_class.b.force`: null → MUST
+    - `varies_by_class.c.force`: null → MUST
+    - `varies_by_class.d.force`: null → MUST
+
+## Cosmetic (normalized text identical)
+- FRD:FRD-IIR
+    - `definition` *(cosmetic)*: An initial report about … agency customers, following FedRAMP [-FedRAMP-] Incident Evaluation and Communication rules.
+
+---
+*FORCE* = normative keyword or `force` changed. *SILENT* = body changed, `updated` log did not.

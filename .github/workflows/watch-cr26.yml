@@ -74,5 +74,16 @@ jobs:
             fi
             cat "$REPORT"
           } > /tmp/issue.md
+          # GitHub rejects issue bodies over 65,536 characters (CR26.v33's report is ~93 KB).
+          # Trim at a line boundary and link the full report, which is already committed.
+          python3 - "$REPORT" <<'PY'
+          import os, sys
+          p = "/tmp/issue.md"; body = open(p, encoding="utf-8").read(); limit = 60000
+          if len(body) > limit:
+              url = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/blob/main/{sys.argv[1]}"
+              cut = body[:limit].rsplit("\n", 1)[0]
+              body = cut + f"\n\n---\n**Report truncated** ({len(body):,} characters; GitHub's issue limit is 65,536). [Full report]({url})\n"
+              open(p, "w", encoding="utf-8").write(body)
+          PY
           gh issue create --title "CR26: $NOTE" --body-file /tmp/issue.md \
             --label "$LABELS" --assignee "$GITHUB_REPOSITORY_OWNER"

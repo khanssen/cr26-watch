@@ -108,7 +108,7 @@ def build_post(old, new, *, old_name, new_name, status, old_sha, new_sha, detect
     ver, released = new["info"]["version"], new["info"].get("last_updated", "")
 
     L = [f"<!-- summary: {dv.one_line(s)} -->",
-         f"# CR26 {new_name}: what changed", "",
+         f"# {new_name if new_name.startswith('CR') else 'CR26 ' + new_name}: what changed", "",
          f"**Dataset version** `{ver}` · **Dataset last_updated** {released} · "
          f"**Detected by cr26-watch** {detected} · **Compared with** `{old_name}`", "",
          "> Everything above **Analysis** is generated from FedRAMP's machine-readable rules and is marked "

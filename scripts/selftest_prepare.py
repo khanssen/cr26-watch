@@ -10,10 +10,10 @@ Usage: python scripts/selftest_prepare.py previous-version|synthetic|no-bump
                     looks like a content change without a version bump.
 """
 import json, sys
-from common import DATA
+from common import DATA, snapshot_files
 
 def snapshots():
-    return sorted(DATA.glob("fedramp-consolidated-rules.20*.json"))
+    return snapshot_files()
 
 def plant(doc):
     doc["FRR"]["AGU"]["info"]["status"] = "active" if doc["FRR"]["AGU"]["info"].get("status") != "active" else "placeholder"

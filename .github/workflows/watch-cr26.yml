@@ -1,7 +1,8 @@
 name: Watch FedRAMP/rules for CR26 changes
 # Security note: step outputs are derived from upstream data. They are passed to shell only
 # through env: (never ${{ }} inside run:), and check_upstream.py rejects any version string
-# that is not YYYY.MM.DD.NN[.sha8] before it can reach a ref, commit message, or output.
+# that is not YYYY.MM.DD.NN[.sha8] or CRnn.vNN[.sha8] before it can reach a ref, commit message,
+# or output. (FedRAMP/rules moved from date versions to "33" + baseline "CR26" on Dec 3, 2026.)
 
 concurrency:
   group: cr26-watch-main

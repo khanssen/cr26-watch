@@ -5,21 +5,19 @@ Exit 0 always. Writes to GITHUB_OUTPUT when set:
 """
 import hashlib, os, re, subprocess, sys, tempfile
 from pathlib import Path
-from common import DATA, ROOT, load, version, utf8_stdout
+from common import DATA, ROOT, load, release_name, snapshot_files, SNAPSHOT_NAME, utf8_stdout
 import datetime as dt
 import fetch_cr26, diff_versions, make_post
 
-# Upstream-derived strings reach git refs, commit messages, and CI outputs. Only this shape passes.
-SAFE_NAME = re.compile(r"\d{4}\.\d{2}\.\d{2}\.\d{2}(\.[0-9a-f]{8})?")
-
+# Upstream-derived strings reach git refs, commit messages, and CI outputs. Only SNAPSHOT_NAME passes.
 def safe(name):
-    if not SAFE_NAME.fullmatch(name):
-        sys.exit(f"refusing unexpected version/snapshot name {name!r}: expected YYYY.MM.DD.NN[.sha8]")
+    if not isinstance(name, str) or not SNAPSHOT_NAME.fullmatch(name):
+        sys.exit(f"refusing unexpected version/snapshot name {name!r}: expected YYYY.MM.DD.NN[.sha8] or CRnn.vNN[.sha8]")
     return name
 
 def snapshot_name(data: bytes, fallback: str) -> str:
-    """The versioned snapshot whose bytes match, as '<version>[.<sha8>]'; else fallback."""
-    for p in DATA.glob("fedramp-consolidated-rules.20*.json"):
+    """The versioned snapshot whose bytes match, as '<name>[.<sha8>]'; else fallback."""
+    for p in snapshot_files():
         if p.read_bytes() == data:
             return p.stem.split(".", 1)[1]
     return fallback
@@ -37,7 +35,7 @@ def main():
             t.write(old_bytes); old_tmp = t.name
         old_doc, new_doc = load(old_tmp), load(new_path)
         md, s = diff_versions.diff(old_doc, new_doc)
-        old_name = safe(snapshot_name(old_bytes, version(old_doc)))
+        old_name = safe(snapshot_name(old_bytes, release_name(old_doc)))
         new_name = safe(new_path.stem.split(".", 1)[1])
         head = ("CONTENT CHANGED WITHOUT VERSION BUMP" if status == "same-version-changed"
                 else "new version") + f" {new_name}"

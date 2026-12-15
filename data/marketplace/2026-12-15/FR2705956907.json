@@ -1,0 +1,70 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2705956907",
+    "ueiNumber": "CGAVQ2BJR1A4",
+    "providerName": "Act Security, Inc.",
+    "serviceName": "Act Security Platform",
+    "serviceAcronym": "ACT",
+    "serviceDescription": "Act Security Platform is a software-as-a-service offering that maps access paths across an organization's cloud accounts and shows configured access next to observed access, so security teams can find and remove excess access. Act reads cloud configuration, identity and audit log data from the customer accounts it is connected to.\n\nAct Security Platform for US customers runs on commercial AWS in the US East (N. Virginia) region, and some of its data stores are third-party cloud services. Federal customers are hosted in the same US environment as commercial customers. AI-assisted analysis runs on Microsoft Azure AI Foundry in the United States; it is on by default, and Act will turn it off for a customer on request. Outside the planned FedRAMP scope: customer tenants hosted in the EU region, and integrations a customer enables with its own third-party tools (for example ticketing or chat).\n\nAct Security is working toward FedRAMP 20x Certification (Program path, Class A first) and Act Security Platform is not FedRAMP Certified yet. Progress is published at https://trust-fedramp.act.security/progress.",
+    "certificationType": "20x",
+    "website": "https://act.security",
+    "logo": "https://trust-fedramp.act.security/act-security-logo.png"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Cybersecurity & Risk Management"
+    ],
+    "nextOngoingCertificationReportDate": "2027-04-02",
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://trust.act.security",
+      "repositoryDescription": "Act Security trust center. Holds the SOC 2 Type II report behind an access request, and the subprocessor list.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Open https://trust.act.security and select Get access. Enter your work email and the details the form asks for, and agree to the Act Security Terms of Service and Privacy Notice. Act Security reviews each request and replies by email. FedRAMP and federal agency staff who can't use the trust center or accept its terms can write to fedramp-security@act.security instead."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "FedRAMP Information"
+        ],
+        "url": "https://trust-fedramp.act.security",
+        "repositoryDescription": "Public FedRAMP page for Act Security: listing status, intended agency use, service scope, contacts and how to request documents.",
+        "authenticationRequired": false
+      },
+      {
+        "repositoryType": [
+          "Progress Reports"
+        ],
+        "url": "https://trust-fedramp.act.security/progress",
+        "repositoryDescription": "Goals, milestones and current status toward FedRAMP Certification, updated at least once a quarter (MKT-IIP-DCP).",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Act Security FedRAMP security team",
+      "contactEmail": "fedramp-security@act.security"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Act Security sales team",
+      "contactEmail": "sales@act.security"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Act Security Platform (US region)",
+      "serviceDescription": "Planned FedRAMP scope, not certified. Security category: Moderate. The Act Security Platform for customers hosted in the US region (access path mapping, findings and reporting), reached through the web application, the API and the MCP server. Federal customers are hosted in the same US environment as commercial customers. The platform reads configuration, identity and audit log data from the cloud accounts the customer connects (AWS, Azure and GCP). AI-assisted analysis (the chat assistant, AI investigation of violations and AI summaries) is included as an optional feature: it runs on Microsoft Azure AI Foundry in the United States, it is on by default, and Act will turn it off for a customer on request. When it is on, the chat assistant and on-demand investigations run when a user starts them, AI investigation also runs automatically on violations the platform imports, and AI summaries are generated when a user opens the related view. Not included: customer tenants hosted in the EU region, and integrations a customer enables with its own third-party tools (for example ticketing or chat)."
+    }
+  ],
+  "ZD_frid_retro": "FR2705956907",
+  "id_matches_expected": true
+}

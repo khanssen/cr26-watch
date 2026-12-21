@@ -1,0 +1,72 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2431252785",
+    "providerName": "Splunk",
+    "serviceName": "Splunk Observability Cloud",
+    "serviceAcronym": "Splunk Observability Cloud",
+    "serviceDescription": "Splunk Observability Cloud (O11y) is a Software-as-a-Service (SaaS) Cloud Service Offering (CSO) that provides a suite of observability capabilities, including Application Performance Monitoring (APM), Infrastructure Monitoring, Real User Monitoring (RUM), Log Observer Connect (LoC), and Synthetic Monitoring. Splunk Observability Cloud is designed to support customers managing Controlled Unclassified Information (CUI), and operates within AWS GovCloud (US) regions to align with federal security and compliance requirements.\n\nSplunk Observability Cloud provides real-time, full-fidelity monitoring and troubleshooting across infrastructure, applications, and user interfaces, ensuring scalability for organizations of any size. The platform is designed to enhance service reliability by detecting and mitigating performance issues, improve user experience through proactive monitoring, and enable faster innovation with continuous visibility into system performance. By continuously analyzing system health, Splunk Observability Cloud helps customers identify anomalies, reduce downtime, and optimize resource utilization.\n\nThe platform allows customers to collect telemetry from on-premises, cloud environments, applications, and user interfaces. By aggregating metrics, traces, and logs from each layer of an IT environment, Splunk transforms raw telemetry into actionable insights presented through dashboards, visualizations, and alerts. These insights enable customers to proactively manage system performance and improve efficiency.\n\nSplunk Observability Cloud facilitates incident resolution by enabling quick identification of service outages and their root causes. It enhances operational intelligence by providing intelligent search capabilities that allow users to locate services, trace IDs, dashboards, charts, or other relevant metrics. This centralized approach to monitoring helps IT and security teams streamline troubleshooting, reduce mean time to resolution (MTTR), and maintain system reliability. The platform’s advanced correlation and alerting capabilities ensure teams can respond swiftly to incidents before they escalate.\n\nTo provide comprehensive full-stack observability, Splunk Observability Cloud integrates multiple monitoring tools into a single platform, offering end-to-end visibility across an organization’s digital infrastructure.",
+    "certificationType": "Rev5",
+    "website": "https://www.splunk.com/en_us/products/observability-cloud.html",
+    "logo": "https://www.splunk.com/content/dam/splunk2/en_us/images/logos/logo-splunk-by-cisco-k.svg"
+  },
+  "serviceProperties": {
+    "businessCategory": [
+      "Analytics",
+      "Operations Management",
+      "System Administration"
+    ],
+    "deploymentModel": "Government Community Cloud",
+    "serviceType": [
+      "SaaS"
+    ],
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://help.splunk.com/en/splunk-observability-cloud/administer/set-up-your-splunk-observability-cloud-organization",
+      "repositoryDescription": "Organization setup and security configuration guidance for Splunk Observability Cloud.",
+      "authenticationRequired": false
+    }
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Splunk Compliance FedRAMP",
+      "contactEmail": "splunk-fedramp@cisco.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Splunk Observability Sales",
+      "contactEmail": "splunk-ssg-o11y-FedRAMP-Sales@cisco.com"
+    }
+  ],
+  "assessor": {
+    "name": "Schellman Compliance, LLC",
+    "assessorID": "136571"
+  },
+  "certifiedServices": [
+    {
+      "serviceName": "Infrastructure Monitoring",
+      "serviceDescription": "Splunk Infrastructure Monitoring (IMM) is a cloud-based SaaS platform designed to provide real-time monitoring and operational intelligence for cloud applications. It ingests high-frequency time-series metric data and delivers dashboards, analytics, and alerts that help organizations track performance trends and detect anomalies. Using streaming analytics, IMM allows enterprises to identify system-wide issues and respond proactively to operational problems before they impact end users."
+    },
+    {
+      "serviceName": "Application Performance Monitoring",
+      "serviceDescription": "Splunk Application Performance Monitoring (APM) provides full visibility into errors, anomalies, and performance issues, helping organizations analyze microservices-based architectures more effectively. With automated root cause analysis, APM enables customers to diagnose and resolve problems quickly, reducing downtime and improving application reliability."
+    },
+    {
+      "serviceName": "Log Observer Connect",
+      "serviceDescription": "Splunk Log Observer Connect (LoC) simplifies log management for operational monitoring, allowing users to collect, process, store, and analyze logs from infrastructure and applications. It features a live log tailing, and the ability to visualize and set alerts based on log data. Log Observer helps teams quickly identify and troubleshoot system issues across distributed environments."
+    },
+    {
+      "serviceName": "Real User Monitoring",
+      "serviceDescription": "Splunk Real User Monitoring (RUM) provides visibility into the performance of web and mobile applications from an end-user perspective. It collects and analyzes browser and mobile transactions, capturing performance metrics, errors, and anomalies. RUM ensures that every browser transaction is monitored, allowing teams to correlate frontend and backend performance for a complete view of application health."
+    },
+    {
+      "serviceName": "Synthetic Monitoring",
+      "serviceDescription": "Splunk Synthetic Monitoring helps teams detect and resolve performance issues before they impact users. It offers guided performance recommendations, visual analysis tools and performance scoring metrics. These capabilities allow customers to prioritize and address bottlenecks, ensuring applications perform optimally while maintaining fast deployment cycles."
+    }
+  ],
+  "ZD_frid_retro": "FR2431252785",
+  "id_matches_expected": true
+}

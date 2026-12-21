@@ -1,0 +1,96 @@
+{
+  "$schema": "https://fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "providerName": "Zendesk, Inc.",
+    "serviceName": "Zendesk Customer Support and Help Desk Platform",
+    "serviceAcronym": "Zendesk Platform",
+    "serviceDescription": "Zendesk is a cloud-based customer service platform, designed for companies that want to build customer relationships that are more meaningful, personal, and productive. Zendesk strives to bring businesses and customers closer together by enabling companies to provide great support and mature with self-service and proactive engagement. It is designed to be easy to use, customize, and scale.",
+    "certificationType": "Rev5",
+    "class": "Class B LI-SaaS",
+    "fedRampPackageId": "FR1821856903",
+    "ueiNumber": "K8JTE3C7S7N5",
+    "website": "https://www.zendesk.com/",
+    "logo": "https://www.zendesk.com/favicon.ico"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Analytics",
+      "Contact Center",
+      "Customer Relations Management (CRM)",
+      "Customer Service",
+      "Human Resources"
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Zendesk Security Team",
+      "contactEmail": "fedramp@zendesk.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Public Sector Sales",
+      "contactEmail": "fedramp@zendesk.com"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Ticketing",
+      "serviceDescription": "Ticketing capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Help Center",
+      "serviceDescription": "Help Center capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Community Forums",
+      "serviceDescription": "Community Forums capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Reporting and Analytics",
+      "serviceDescription": "Reporting and Analytics capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Voice",
+      "serviceDescription": "Voice capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Messaging",
+      "serviceDescription": "Messaging capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Agent Workspace",
+      "serviceDescription": "Agent Workspace capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "AI Agents",
+      "serviceDescription": "AI Agents capabilities included in the Zendesk Customer Support and Help Desk Platform."
+    },
+    {
+      "serviceName": "Contact Center",
+      "serviceDescription": "Contact Center Suite Add-On."
+    },
+    {
+      "serviceName": "Quality Assurance",
+      "serviceDescription": "Quality Assurance Suite Add-On."
+    },
+    {
+      "serviceName": "Copilot",
+      "serviceDescription": "Copilot Suite Add-On."
+    },
+    {
+      "serviceName": "Workforce Management",
+      "serviceDescription": "Workforce Management Suite Add-On."
+    },
+    {
+      "serviceName": "Advanced Data Privacy and Protection (ADPP)",
+      "serviceDescription": "Advanced Data Privacy and Protection (ADPP) Suite Add-On."
+    }
+  ],
+  "ZD_frid_retro": "FR1821856903",
+  "id_matches_expected": true
+}

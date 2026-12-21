@@ -1,0 +1,264 @@
+{
+  "serviceIdentification": {
+    "fedRampPackageId": "FR2704735984",
+    "ueiNumber": "C9YVFFHEW3H9",
+    "providerName": "Certiv, Inc.",
+    "serviceName": "Certiv AI Agent Assurance Platform",
+    "serviceAcronym": "CERTIV",
+    "serviceDescription": "Certiv watches what AI agents do on work devices. Scout on the device sends us what the agent did. we apply your rules. not FedRAMP certified yet.",
+    "certificationType": "20x",
+    "website": "https://certiv.ai/",
+    "logo": "https://certiv.ai/logo/logo_and_name_color-light.svg"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Artificial Intelligence (AI)",
+      "Cybersecurity & Risk Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center",
+        "Assessment Reports",
+        "Policies"
+      ],
+      "url": "https://trust.certiv.ai",
+      "repositoryDescription": "Certiv Trust Center. security overview, subprocessors, compliance status. SOC 2 report and FedRAMP materials on request.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Select Request Access on https://trust.certiv.ai and use your agency email address, or email security@certiv.ai with your name, agency and role."
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://docs.certiv.ai/docs/organization/settings/",
+      "repositoryDescription": "admin docs - org settings, SSO, MFA, Scout rollout.",
+      "authenticationRequired": true,
+      "accessRequestInstructions": "Sign in with your Certiv console account. Agencies evaluating Certiv can email security@certiv.ai for access."
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "FedRAMP Information"
+        ],
+        "url": "https://certiv.ai/fedramp/",
+        "repositoryDescription": "this data in human-readable form, plus status and quarterly updates.",
+        "authenticationRequired": false
+      }
+    ],
+    "nextOngoingCertificationReportDate": "2027-01-31"
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Certiv Security",
+      "contactEmail": "security@certiv.ai"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Certiv Sales",
+      "contactEmail": "hello@certiv.ai"
+    }
+  ],
+  "certifiedServices": [
+    {
+      "serviceName": "Certiv Console",
+      "serviceDescription": "app.certiv.ai - policies, devices, sessions, findings, approvals. proposed Moderate."
+    },
+    {
+      "serviceName": "Policy decision API",
+      "serviceDescription": "api.certiv.ai. takes agent traffic from Scout, answers allow, block, rewrite or pause. proposed Moderate."
+    },
+    {
+      "serviceName": "Human approvals",
+      "serviceDescription": "holds a risky agent action till someone allows or denies it. proposed Moderate."
+    },
+    {
+      "serviceName": "Agent discovery and inventory",
+      "serviceDescription": "list of AI agents, MCP servers and local models seen on enrolled devices. proposed Moderate."
+    },
+    {
+      "serviceName": "Scout management",
+      "serviceDescription": "enrolls Scout devices, sends rules, settings, update and disable commands, takes in health data. proposed Moderate."
+    }
+  ],
+  "thirdPartyInformationResources": {
+    "certified": [
+      {
+        "fedRampCertifiedThirdPartyInformationResource": "AGENCYAMAZONEW",
+        "useCase": "AWS US East/West hosts the Certiv cloud service (EKS, Aurora PostgreSQL, S3, KMS, CloudFront, Bedrock, SES)."
+      }
+    ],
+    "nonCertified": [
+      {
+        "name": "Stytch",
+        "provider": "Stytch, Inc.",
+        "website": "https://stytch.com",
+        "useCase": "Customer sign-in, single sign-on and organization membership for the console."
+      },
+      {
+        "name": "Sentry",
+        "provider": "Functional Software, Inc.",
+        "website": "https://sentry.io",
+        "useCase": "Error monitoring for the API and console."
+      },
+      {
+        "name": "PostHog",
+        "provider": "PostHog, Inc.",
+        "website": "https://posthog.com",
+        "useCase": "Product usage analytics for the console."
+      },
+      {
+        "name": "Google Cloud DLP",
+        "provider": "Google LLC",
+        "website": "https://cloud.google.com/sensitive-data-protection",
+        "useCase": "Optional content scanning, used only when a customer turns on the DLP integration."
+      }
+    ]
+  },
+  "metadata": {
+    "responsibleOfficial": {
+      "name": "Paul Allen",
+      "title": "Chief Executive Officer",
+      "contactEmail": "security@certiv.ai"
+    },
+    "version": "1.1.0",
+    "lastUpdated": "2026-12-06T05:23:58+00:00",
+    "updateSource": "certiv-marketing-website src/data/fedramp/certification-package-overview.json"
+  },
+  "relevantPolicies": [
+    {
+      "policyName": "FedRAMP Communications and Security Inbox Procedure",
+      "documentName": "FedRAMP Communications Procedure",
+      "summary": "FedRAMP mail lands in security@. who answers, how fast, where its logged.",
+      "wordCount": 649,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "AFC-CSO-INB",
+        "AFC-CSO-RCV",
+        "AFC-CSO-CRA",
+        "CDS-CSO-UTC"
+      ]
+    },
+    {
+      "policyName": "FedRAMP Vulnerability Detection and Response Procedure",
+      "documentName": "FedRAMP Vulnerability Detection and Response Procedure",
+      "summary": "where we look for vulns and the deadlines to confirm, rate and fix them.",
+      "wordCount": 818,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "VDR-CSO-DET",
+        "VDR-TFR-PCD",
+        "VDR-TFR-RMN",
+        "VDR-TFR-PVR"
+      ]
+    },
+    {
+      "policyName": "FedRAMP Incident Reporting Addendum",
+      "documentName": "FedRAMP Incident Reporting Addendum",
+      "summary": "the FedRAMP bits of incident response - who we tell and when.",
+      "wordCount": 732,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "IEC-CSO-IIR",
+        "IEC-CSO-OIR",
+        "IEC-CSO-FIR",
+        "KSI-INR-RIR"
+      ]
+    },
+    {
+      "policyName": "FedRAMP Continuous Monitoring and Reporting Procedure",
+      "documentName": "FedRAMP Continuous Monitoring and Reporting Procedure",
+      "summary": "quarterly report, package kept current, pages checked against the json.",
+      "wordCount": 687,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "CCM-OCR-AVL",
+        "CCM-OCR-NRD",
+        "CDS-CSO-CBF",
+        "MKT-IIP-DLA"
+      ]
+    },
+    {
+      "policyName": "KSI Persistent Review Procedure",
+      "documentName": "KSI Persistent Review Procedure",
+      "summary": "per KSI - what we check, the evidence, how often, who signs.",
+      "wordCount": 922,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "KSI-IAM-AAM",
+        "KSI-CMT-LMC",
+        "KSI-CNA-RNT",
+        "KSI-SVC-SIN"
+      ]
+    },
+    {
+      "policyName": "Security Training Program and Effectiveness Review",
+      "documentName": "Security Training Program and Effectiveness Review",
+      "summary": "training by role. did it work.",
+      "wordCount": 714,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "KSI-CED-RAT"
+      ]
+    },
+    {
+      "policyName": "Role-Specific Security Training Module",
+      "documentName": "Role-Specific Security Training Module",
+      "summary": "yearly, for anyone with prod access. read it, sign it.",
+      "wordCount": 703,
+      "version": "1",
+      "lastUpdated": "2026-12-05",
+      "relatedPractices": [
+        "KSI-CED-RAT"
+      ]
+    },
+    {
+      "policyName": "Access Control Policy",
+      "documentName": "[Certiv] Access Control Policy",
+      "summary": "least privilege, role based access, MFA on privileged access. quarterly access reviews, access removed within 24 business hours.",
+      "wordCount": 1949,
+      "version": "1.0.0",
+      "lastUpdated": "2026-04-24",
+      "relatedPractices": [
+        "CDS-UTC-AGA",
+        "KSI-IAM-AAM",
+        "KSI-IAM-APM"
+      ]
+    },
+    {
+      "policyName": "Incident Response Plan",
+      "documentName": "[Certiv] Incident Response Plan",
+      "summary": "how incidents get reported, rated P0 to P3, worked and closed. who decides on breach notices.",
+      "wordCount": 2245,
+      "version": "1.0.0",
+      "lastUpdated": "2026-04-24",
+      "relatedPractices": [
+        "KSI-INR-RIR",
+        "IEC-CSO-IIR"
+      ]
+    },
+    {
+      "policyName": "Human Resource Security Policy",
+      "documentName": "[Certiv] Human Resource Security Policy",
+      "summary": "background checks, security training at hire and yearly, offboarding.",
+      "wordCount": 779,
+      "version": "1.0.0",
+      "lastUpdated": "2026-04-24",
+      "relatedPractices": [
+        "KSI-CED-RAT"
+      ]
+    }
+  ],
+  "ZD_frid_retro": "FR2704735984",
+  "id_matches_expected": true
+}

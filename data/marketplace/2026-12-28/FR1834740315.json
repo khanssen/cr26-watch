@@ -1,0 +1,71 @@
+{
+  "$schema": "https://www.fedramp.gov/schemas/fedramp-certification-package-overview-schema-2026-06-24.json",
+  "serviceIdentification": {
+    "fedRampPackageId": "FR1834740315",
+    "providerName": "Databricks, Inc.",
+    "serviceName": "Databricks on AWS US East/West",
+    "serviceAcronym": "DBX-EW",
+    "serviceDescription": "The Databricks Data + AI Platform is a unified, AI-powered platform built on a lakehouse architecture to provide an open, unified foundation for all data and governance, and is powered by a Data Intelligence Engine and Apache Spark™ that understands the uniqueness of your data. It enables organizations to process, govern, and extract actionable insights from all their data using both machine learning (ML) and generative AI, including large language models (LLMs). It unifies data engineering, analytics (SQL), and AI workloads, simplifying data management and accelerating analytics with features like automated extract, transform, and load (ETL), advanced query optimization, and AI-driven data cataloging. The platform's Data Intelligence Engine understands the unique semantics and usage patterns of an organization's data, offering natural language access, tailored recommendations, and robust governance and privacy controls. The offering is FedRAMP authorized at the Class C (formerly Moderate) impact level. See https://docs.databricks.com/aws/en/security/privacy/fedramp#regional-support-for-features for the services included in this certification, by region.",
+    "certificationType": "Rev5",
+    "website": "https://www.databricks.com/solutions/industries/federal-government",
+    "logo": "https://docs.databricks.com/aws/en/img/logo.svg",
+    "ueiNumber": "JJZCW7PZP8Q4"
+  },
+  "serviceProperties": {
+    "serviceType": [
+      "PaaS",
+      "SaaS"
+    ],
+    "deploymentModel": "Public Cloud",
+    "businessCategory": [
+      "Analytics",
+      "Artificial Intelligence (AI)",
+      "Data Management"
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center",
+        "Assessment Reports"
+      ],
+      "url": "https://www.databricks.com/trust/fedramp",
+      "repositoryDescription": "Databricks Trust Center hosting FedRAMP certification data, authorization artifacts, and Certification Data Sharing (CDS) access.",
+      "authenticationRequired": false
+    },
+    "secureConfigurationGuidance": {
+      "repositoryType": [
+        "Secure Configuration Guidance"
+      ],
+      "url": "https://docs.databricks.com/aws/en/security/index.html",
+      "repositoryDescription": "Databricks Security and Compliance documentation and Security Best Practices / secure configuration guidance for the platform.",
+      "authenticationRequired": false
+    },
+    "additionalRepositories": [
+      {
+        "repositoryType": [
+          "Service List"
+        ],
+        "url": "https://docs.databricks.com/aws/en/security/privacy/fedramp#regional-support-for-features",
+        "repositoryDescription": "Regional support for features: the services included in this certification, by region.",
+        "authenticationRequired": false
+      }
+    ]
+  },
+  "contactInformation": [
+    {
+      "contactType": "Security",
+      "contactName": "Databricks Security Team",
+      "contactEmail": "federal-compliance@databricks.com"
+    },
+    {
+      "contactType": "Sales",
+      "contactName": "Databricks Public Sector Sales",
+      "contactEmail": "federal-compliance@databricks.com"
+    }
+  ],
+  "assessor": {
+    "name": "Fortreum, LLC",
+    "assessorID": "201664"
+  },
+  "ZD_frid_retro": "FR1834740315",
+  "id_matches_expected": true
+}
